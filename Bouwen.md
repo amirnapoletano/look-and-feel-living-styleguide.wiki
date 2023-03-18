@@ -1,4 +1,4 @@
-Het bouwen in code wat best wel makkelijk, ik moest alleen maar een voorbeeld van een link maken, wanner hij word gehooverd en wanner hij gewoon statisch was.
+Het bouwen in code wat best wel makkelijk, ik moest alleen maar een voorbeeld van een link maken, van wanner hij wordt gehoverd en wanner hij gewoon statisch was.
 
 # Image van de `links` styleguide
 <img width="1296" alt="Screenshot 2023-03-18 at 15 37 07" src="https://user-images.githubusercontent.com/81859699/226112779-6c5ef9e6-aa6e-4e85-9c68-261c981f27e3.png">
@@ -85,4 +85,28 @@ body {
   background-color: var(--body-color);
   display: grid-col 1fr, 1fr;
 }
+
+li {
+  list-style: none;
+}
+
+  .link {
+  color: var(--black);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.hoverstate{
+  color: var(--magenta);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+a:hover {
+  color: var(--magenta);
+}
+
+
+
 ```
