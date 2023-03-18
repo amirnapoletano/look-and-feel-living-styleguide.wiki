@@ -46,7 +46,7 @@ https://github.com/amirdev98/look-and-feel-living-styleguide/blob/main/index.htm
 ```
 
 
-
+CSS code dat dat ik heb geschreven in de eerste week: 
 # CSS code
 
 https://github.com/amirdev98/look-and-feel-living-styleguide/blob/main/style.css
@@ -86,6 +86,12 @@ body {
   display: grid-col 1fr, 1fr;
 }
 
+```
+
+
+CSS code dat ik heb geschreven in de tweede week:
+
+```css
 li {
   list-style: none;
 }
@@ -106,7 +112,10 @@ li {
 a:hover {
   color: var(--magenta);
 }
-
-
-
 ```
+
+
+
+
+
+
