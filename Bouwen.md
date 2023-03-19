@@ -7,7 +7,6 @@ Het bouwen in code wat best wel makkelijk, ik moest alleen maar een voorbeeld va
 
 # HTML code van de styleguide
 
-https://github.com/amirdev98/look-and-feel-living-styleguide/blob/main/index.html
 
 ```html
 <!DOCTYPE html>
@@ -49,7 +48,6 @@ https://github.com/amirdev98/look-and-feel-living-styleguide/blob/main/index.htm
 CSS code dat dat ik heb geschreven in de eerste week: 
 # CSS code
 
-https://github.com/amirdev98/look-and-feel-living-styleguide/blob/main/style.css
 
 ```css
 /* ROOT */
